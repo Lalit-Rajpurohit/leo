@@ -1,0 +1,370 @@
+:root {
+  --brand-red: #c81f26;
+  --text: #1f1f1f;
+  --bg: #f8f5f1;
+  --surface: #ffffff;
+  --muted: #565656;
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 0.01em;
+  color: #171717;
+}
+
+a {
+  color: var(--brand-red);
+}
+
+a:hover,
+a:focus-visible {
+  color: #9f1419;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 1100;
+  background: #111;
+  color: #fff;
+  padding: 0.6rem 0.85rem;
+  border-radius: 0 0 0.4rem 0.4rem;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 1rem;
+}
+
+.navbar {
+  background: rgba(255, 255, 255, 0.97) !important;
+  backdrop-filter: blur(4px);
+}
+
+.brand-name {
+  font-family: "Playfair Display", serif;
+  font-size: 1.15rem;
+  color: #191919;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: #2d2d2d;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--brand-red);
+}
+
+.hero {
+  position: relative;
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  background-image: url("../images/LeopoldCafe_gobeirne.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-arch {
+  max-width: 560px;
+  margin: 0 auto;
+  color: #fff;
+  background: linear-gradient(180deg, #d8282e 0%, #b9181f 100%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 220px 220px 22px 22px;
+  padding: 2.2rem 1.4rem 1.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.33);
+}
+
+.hero-since {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-weight: 600;
+  font-size: 0.8rem;
+  opacity: 0.96;
+}
+
+.hero-arch h1 {
+  color: #fff;
+  margin: 0.4rem 0 0.2rem;
+  font-size: clamp(2rem, 7vw, 3.35rem);
+}
+
+.hero-tagline {
+  margin: 0;
+  font-size: 1.02rem;
+  color: #ffeaea;
+}
+
+.section-pad {
+  padding: 4.25rem 0;
+}
+
+.section-surface {
+  background: var(--surface);
+}
+
+.section-title {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.65rem, 3.1vw, 2.2rem);
+}
+
+.section-subtitle {
+  margin: 0 auto;
+  max-width: 660px;
+  color: var(--muted);
+}
+
+.lead-copy {
+  max-width: 68ch;
+  margin-bottom: 0;
+  color: #2b2b2b;
+}
+
+.about-image {
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+  object-fit: cover;
+}
+
+.menu-card {
+  background: var(--surface);
+  border: 1px solid #e8e2da;
+  border-radius: 14px;
+  padding: 1.2rem 1.15rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card h3 {
+  margin-bottom: 0.45rem;
+  font-size: 1.3rem;
+}
+
+.menu-card p {
+  margin-bottom: 0.55rem;
+  color: #383838;
+}
+
+.menu-card .price {
+  margin-bottom: 0;
+  font-weight: 700;
+  color: #111;
+}
+
+.menu-card:hover,
+.menu-card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+}
+
+.info-panel {
+  background: var(--surface);
+  border: 1px solid #e6dfd4;
+  border-radius: 14px;
+  padding: 1.1rem 1.1rem 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.panel-title {
+  font-size: 1.35rem;
+  margin-bottom: 0.6rem;
+}
+
+.hours-table th,
+.hours-table td {
+  color: #252525;
+  background: transparent !important;
+  border-color: #e5ddd0;
+}
+
+.contact-line {
+  margin-bottom: 0.75rem;
+}
+
+.map-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.map-wrap iframe {
+  display: block;
+  width: 100%;
+  min-height: 320px;
+  border: 0;
+}
+
+.gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.24s ease, filter 0.24s ease;
+}
+
+.gallery-item:hover img,
+.gallery-item:focus-within img {
+  transform: scale(1.03);
+  filter: brightness(1.07);
+}
+
+.form-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid #e7e1d8;
+  border-radius: 16px;
+  padding: 1.3rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.form-control {
+  border-color: #d5d1c8;
+}
+
+.form-control:focus {
+  border-color: #c75459;
+  box-shadow: 0 0 0 0.24rem rgba(200, 31, 38, 0.16);
+}
+
+.btn-brand {
+  background: var(--brand-red);
+  color: #fff;
+  border: 0;
+  font-weight: 600;
+  padding: 0.62rem 1.2rem;
+}
+
+.btn-brand:hover,
+.btn-brand:focus-visible {
+  background: #a7141a;
+  color: #fff;
+}
+
+.form-note {
+  margin-top: 0.95rem;
+  color: #464646;
+  font-size: 0.93rem;
+}
+
+.site-footer {
+  background: #141414;
+  color: #f2f2f2;
+  padding: 1.5rem 0;
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  border: 1px solid #777;
+  color: #f4f4f4;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  border-color: #fff;
+  color: #fff;
+}
+
+.footer-meta {
+  margin-top: 0.8rem;
+  color: #d6d6d6;
+  font-size: 0.94rem;
+}
+
+:focus-visible {
+  outline: 2px solid #222;
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    min-height: 86vh;
+  }
+
+  .hero-arch {
+    padding: 2.9rem 2.3rem 2.1rem;
+    border-radius: 260px 260px 26px 26px;
+  }
+
+  .section-pad {
+    padding: 5.1rem 0;
+  }
+
+  .map-wrap iframe {
+    min-height: 420px;
+  }
+
+  .gallery-item img {
+    height: 210px;
+  }
+
+  .form-shell {
+    padding: 1.6rem;
+  }
+}
